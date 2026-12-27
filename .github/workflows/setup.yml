@@ -1,4 +1,4 @@
-name: Setup Library
+name: Setup Library 2
 on:
   push:
     paths:
